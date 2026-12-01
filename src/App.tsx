@@ -1,7 +1,7 @@
-import reactEssen from "./assets/react-essentials-.jpeg";
-import TabButton from "./components/TabButton";
+import reactEssen from "@/assets/react-essentials-.jpeg";
 
 import "./App.css";
+import TabButton from "@/components/TabButton";
 
 function App() {
   return (
